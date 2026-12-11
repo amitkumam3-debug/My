@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "393cd43f824b27e1def06f7b8e140ac81bff70ff12fde2a138b82092fe1ee2d3",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796811090.4856431
+  },
+  "@evolegend": {
+    "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+    "is_admin": true,
+    "credits": 9999999,
+    "guilds": [],
+    "created": 1796811090.5245728
+  }
+}
